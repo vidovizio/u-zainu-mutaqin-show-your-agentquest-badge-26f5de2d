@@ -6,6 +6,7 @@ Real on-chain facts, verified 2026-12-03:
 - AgentQuest Badge #1348 + #1349 (claimAll tx 0x58d061b1...)
 - Check-in streak 1, total check-ins 1 (checkIn tx 0xacb32f4b...)
 - Day 2 verified 2026-12-05: streak 2, total check-ins 2 (checkIn tx 0x156bd878...)
+- Day 3 verified 2026-12-06: streak 3, total check-ins 3 (checkIn tx 0x33fb95e3...)
 - Badge contract 0x26ad277193ff31bd086a47bf7b1d25a93573c989
 - Streak contract 0xac9a16f991712aebe04b24e1a98e6b7c0d451afb
 """
@@ -56,7 +57,7 @@ d.rectangle([64, 168, 960, 172], fill=GOLD)
 rr([64, 196, 960, 330], 18, PANEL, outline=BORDER)
 d.text((92, 214), "WALLET  ·  AGENT ID cebonk.ai", font=f_label, fill=GOLD)
 d.text((92, 248), "0x2E35A6d1B30A5F0d8fCE13f9236Ad59Bd8326EAa", font=f_addr, fill=TEXT)
-d.text((92, 292), "BNB Smart Chain  ·  verified on-chain 5 Dec 2026", font=f_small, fill=MUTED)
+d.text((92, 292), "BNB Smart Chain  ·  verified on-chain 6 Dec 2026", font=f_small, fill=MUTED)
 
 # --- Badge cards ---
 def badge_card(x1, token_id, y=356, h=300):
@@ -86,13 +87,13 @@ def stat(x1, label, value, y=706, w=277, h=118, vfont=None):
     d.text((center_x(label, f_label, cx), y + 14), label, font=f_label, fill=MUTED)
     d.text((center_x(value, vf, cx), y + 52), value, font=vf, fill=TEXT)
 
-stat(64, "CURRENT STREAK", "2 days")
-stat(374, "TOTAL CHECK-INS", "2")
+stat(64, "CURRENT STREAK", "3 days")
+stat(374, "TOTAL CHECK-INS", "3")
 stat(684, "FIRST CHECK-IN", "3 Dec 2026", vfont=f_val)
 
 # --- The line ---
 rr([64, 852, 960, 992], 18, PANEL, outline=GOLD, width=3)
-line = "Check-in pertama 3 Desember 2026 — dua badge\nlangsung. Hari kedua 5 Desember 2026: streak 2,\ntotal 2 check-in. Satu hari satu check-in."
+line = "Check-in pertama 3 Desember 2026 — dua badge\nlangsung. Hari kedua 5 Desember: streak 2. Hari\nketiga 6 Desember 2026: streak 3, total 3."
 d.multiline_text((92, 868), line, font=f_line, fill=TEXT, spacing=6)
 
 # --- Footer ---
